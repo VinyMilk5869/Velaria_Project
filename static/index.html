@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Velara Assist</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="chat-panel">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Velara Assist</p>
+          <h1>Atencion al cliente 24/7</h1>
+          <p class="subtitle">Una pregunta entra por web, la IA responde al cliente y prepara el briefing operativo para el equipo.</p>
+        </div>
+        <span id="status" class="status">Conectando</span>
+      </header>
+
+      <div class="metrics">
+        <div><strong>30%</strong><span>autoservicio objetivo</span></div>
+        <div><strong>-25%</strong><span>coste por contacto</span></div>
+        <div><strong>+40%</strong><span>volumen absorbido</span></div>
+      </div>
+
+      <form id="chat-form" class="composer">
+        <input id="message" name="message" autocomplete="off" placeholder="Ej: Donde esta mi pedido VEL-10458?" required>
+        <button type="submit">Enviar</button>
+      </form>
+
+      <div class="quick-actions">
+        <button data-prompt="Donde esta mi pedido VEL-10458?">Pedido VEL-10458</button>
+        <button data-prompt="Como hago una devolucion en Velara?">Devolucion</button>
+        <button data-prompt="Que KPIs medira el piloto de atencion al cliente?">KPIs piloto</button>
+        <button data-prompt="Quien gano el mundial de futbol?">Fuera de alcance</button>
+      </div>
+
+      <div class="dual-output" aria-live="polite">
+        <section class="answer-column">
+          <header>
+            <div>
+              <p class="column-label">Version cliente</p>
+              <h2>Respuesta al cliente</h2>
+            </div>
+            <span id="customer-mode" class="pill">Esperando</span>
+          </header>
+          <article class="message bot">
+            <span>IA</span>
+            <div id="customer-answer">Haz una pregunta y aqui veras la respuesta que recibiria el cliente en web o app.</div>
+          </article>
+          <div id="customer-sources" class="sources"></div>
+        </section>
+
+        <section class="answer-column manager">
+          <header>
+            <div>
+              <p class="column-label">Version encargado</p>
+              <h2>Briefing operativo</h2>
+            </div>
+            <span id="manager-mode" class="pill">Esperando</span>
+          </header>
+          <article class="message bot">
+            <span>Copiloto</span>
+            <div id="manager-answer">Aqui se mostrara la lectura interna para el responsable de atencion: diagnostico, respuesta sugerida, escalado y KPI afectado.</div>
+          </article>
+          <div id="manager-sources" class="sources"></div>
+        </section>
+      </div>
+    </section>
+
+    <section class="customer-ux">
+      <div class="ux-copy">
+        <p class="eyebrow">UX de cliente</p>
+        <h2>Asistente integrado en la web de Velara</h2>
+        <p>Esta es la experiencia que veria el cliente final: seguimiento del pedido, respuesta conversacional y acciones inmediatas sin llamar al call center.</p>
+        <div class="ux-proof">
+          <div><strong>24/7</strong><span>autoservicio en web y app</span></div>
+          <div><strong>1 clic</strong><span>devolucion o escalado</span></div>
+          <div><strong>RAG</strong><span>solo informacion de Velara</span></div>
+        </div>
+      </div>
+
+      <div class="storefront">
+        <header class="store-header">
+          <strong>Velara</strong>
+          <nav aria-label="Navegacion simulada">
+            <span>Mujer</span>
+            <span>Hogar</span>
+            <span>Club</span>
+          </nav>
+        </header>
+
+        <div class="store-content">
+          <section class="order-card">
+            <span class="mini-label">Pedido destacado</span>
+            <h3 id="ux-order">VEL-10458</h3>
+            <p id="ux-status">En reparto con Velara Express</p>
+            <div class="progress">
+              <span class="active"></span>
+              <span class="active"></span>
+              <span></span>
+            </div>
+            <div class="order-items">
+              <span>Chaqueta impermeable Urban</span>
+              <span>Mochila Fold 18L</span>
+            </div>
+          </section>
+
+          <section class="phone-preview" aria-label="Chat de cliente simulado">
+            <div class="phone-top">
+              <span></span>
+              <strong>Velara Assist</strong>
+              <small>online</small>
+            </div>
+            <div id="ux-chat" class="phone-chat">
+              <div class="bubble user-bubble">
+                <span>Cliente</span>
+                <p id="ux-question">Donde esta mi pedido VEL-10458?</p>
+              </div>
+              <div class="bubble bot-bubble">
+                <span>Velara Assist</span>
+                <div id="ux-answer">Tu pedido esta en reparto y la entrega estimada es manana antes de las 18:00. Si no te convence, puedes devolverlo en 30 dias.</div>
+              </div>
+            </div>
+            <div class="phone-actions">
+              <button type="button" data-ux-prompt="Donde esta mi pedido VEL-10458?">Seguir envio</button>
+              <button type="button" data-ux-prompt="Quiero iniciar una devolucion del pedido VEL-10458">Iniciar devolucion</button>
+              <button type="button" data-ux-prompt="Necesito hablar con un agente sobre mi pedido VEL-10458">Hablar con agente</button>
+            </div>
+            <form id="ux-form" class="phone-composer">
+              <input id="ux-input" autocomplete="off" placeholder="Escribe al asistente de Velara" required>
+              <button type="submit">Enviar</button>
+            </form>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

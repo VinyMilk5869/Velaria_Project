@@ -1,0 +1,38 @@
+[
+  {
+    "order_id": "VEL-10458",
+    "customer_email": "ana@demo.com",
+    "customer_name": "Ana Martin",
+    "status": "En reparto",
+    "carrier": "Velara Express",
+    "eta": "manana antes de las 18:00",
+    "items": ["Chaqueta impermeable Urban", "Mochila Fold 18L"],
+    "total": 128.40,
+    "club_member": true,
+    "return_allowed": true
+  },
+  {
+    "order_id": "VEL-20419",
+    "customer_email": "carlos@demo.com",
+    "customer_name": "Carlos Ruiz",
+    "status": "Preparando en almacen",
+    "carrier": "Pendiente de asignar",
+    "eta": "2 dias laborables",
+    "items": ["Auriculares Nova Lite"],
+    "total": 59.90,
+    "club_member": false,
+    "return_allowed": true
+  },
+  {
+    "order_id": "VEL-33021",
+    "customer_email": "marta@demo.com",
+    "customer_name": "Marta Lopez",
+    "status": "Entregado",
+    "carrier": "Correos Express",
+    "eta": "entregado el 18/06/2026",
+    "items": ["Set de sabanas Cotton Home"],
+    "total": 42.00,
+    "club_member": true,
+    "return_allowed": true
+  }
+]

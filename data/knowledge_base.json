@@ -1,0 +1,62 @@
+[
+  {
+    "id": "vision_2027",
+    "title": "Vision Velara 2027",
+    "category": "empresa",
+    "content": "Velara quiere convertirse en 2027 en un retailer que decide con datos. La hoja de ruta busca reducir perdidas de inventario de 4,2M EUR a menos de 2M EUR, superar el 50% de atencion en autoservicio, reactivar Velara Club y tener 6 a 8 modelos de IA gobernados por el AI Center of Excellence."
+  },
+  {
+    "id": "piloto_atencion",
+    "title": "Piloto elegido: asistente IA de atencion al cliente",
+    "category": "piloto",
+    "content": "El primer piloto es un asistente IA de atencion al cliente en web y app. Resuelve consultas frecuentes 24/7 sobre estado de pedido, devoluciones, disponibilidad y politicas de Velara. Se eligio por su alto impacto, baja dependencia de calidad de datos, riesgo legal limitado y porque Azure OpenAI ya esta contratado."
+  },
+  {
+    "id": "alcance",
+    "title": "Alcance funcional del asistente",
+    "category": "producto",
+    "content": "El asistente responde solo sobre informacion de Velara. Puede explicar politicas, consultar pedidos simulados, orientar devoluciones, informar disponibilidad y escalar a un agente humano cuando la consulta no esta cubierta o requiere decision sensible."
+  },
+  {
+    "id": "devoluciones",
+    "title": "Politica de devoluciones",
+    "category": "politicas",
+    "content": "Velara permite devolver productos de moda, hogar y electronica ligera en un plazo de 30 dias desde la entrega. El producto debe estar en buen estado y con embalaje original cuando aplique. Los miembros Velara Club tienen recogida gratuita en domicilio para pedidos superiores a 50 EUR."
+  },
+  {
+    "id": "garantias",
+    "title": "Garantias",
+    "category": "politicas",
+    "content": "Los productos de electronica ligera vendidos por Velara tienen garantia legal de 3 anos. Si el producto llega danado o falla durante los primeros 30 dias, el cliente puede solicitar sustitucion prioritaria o reembolso."
+  },
+  {
+    "id": "envios",
+    "title": "Envios y seguimiento",
+    "category": "logistica",
+    "content": "Velara ofrece entrega estandar en 2 a 4 dias laborables y entrega express en 24 a 48 horas en capitales principales. El estado del pedido se puede consultar con el identificador de pedido y el email del cliente."
+  },
+  {
+    "id": "velara_club",
+    "title": "Velara Club",
+    "category": "fidelizacion",
+    "content": "Velara Club es el programa de fidelizacion. Los miembros acumulan puntos, reciben ofertas personalizadas y pueden acceder a recogida gratuita en devoluciones de pedidos superiores a 50 EUR. La transformacion con IA usara estos datos siempre con minimizacion y seudonimizacion."
+  },
+  {
+    "id": "kpis_piloto",
+    "title": "KPIs del piloto",
+    "category": "metricas",
+    "content": "El piloto se medira por tasa de autoservicio del 30%, reduccion del coste por contacto del 25%, CSAT objetivo mayor o igual a 7,8 sobre 10, consultas resueltas sin escalar mayor o igual al 45%, AHT un 20% menor y precision validada en top intents mayor o igual al 90%."
+  },
+  {
+    "id": "legal",
+    "title": "Cumplimiento legal y etico",
+    "category": "cumplimiento",
+    "content": "El asistente de atencion es un caso de riesgo limitado bajo el EU AI Act. Debe informar de que el usuario habla con IA, mantener control humano en escalados, aplicar GDPR por diseno, minimizar datos personales y registrar las interacciones relevantes para auditoria."
+  },
+  {
+    "id": "escalado_humano",
+    "title": "Escalado a agente humano",
+    "category": "operacion",
+    "content": "El asistente debe escalar a un agente humano si el cliente pide una compensacion excepcional, amenaza con reclamacion legal, pregunta por empleo, comparte datos sensibles no necesarios o plantea una consulta fuera del conocimiento de Velara."
+  }
+]
